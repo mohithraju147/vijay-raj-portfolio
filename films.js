@@ -16,6 +16,8 @@ window.FILMS = [
    bg:"linear-gradient(160deg,#b0130e,#2a0403)", tint:"#b3120f", accent:"#ff2b20"},
   {slug:"sainika-2", title:"Sainika 2", role:"Film Editor", status:"Recently Started", director:"Puneeth Rudranag", cast:["C P Yogeeshwara","Dhyan Yogeeshwara"],
    bg:"linear-gradient(160deg,#4a4540,#111)", tint:"#7a7268", accent:"#e6dfd4"},
+  {slug:"yrk", title:"YRK", role:"Film Editor", status:"Ongoing", director:"Puneeth Rudranag", cast:["Yuva Rajkumar"],
+   bg:"linear-gradient(160deg,#5a2a0c,#0b0504)", tint:"#a8641f", accent:"#e2c28a"},
   {slug:"the-villain", title:"The Villain", role:"Associate Editor", status:"Released", director:"Prem", cast:["Kichcha Sudeepa","Dr. Shivaraj Kumar"]},
   {slug:"ekloveya", title:"Ek Love Ya", role:"Associate Editor", status:"Released"},
   {slug:"shiva-143", title:"Shiva 143", role:"Associate Editor", status:"Released"},
