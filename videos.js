@@ -4,6 +4,8 @@
 //   type  = one of VIDEO_TYPES below, spelled the same way
 //   image = for a poster picture instead of a video: use image:"assets/announcements/name.jpg" and no id
 window.VIDEOS = [
+  {id:"q90QZUJCkK0", film:"rakkasapuradhol", title:"Rakkasapuradhol", type:"Lyrical Video", label:"Title Song", channel:"Anand Audio", nopage:true},
+  {id:"jMa5fUubxBE", film:"rakkasapuradhol", title:"Rakkasapuradhol", type:"Lyrical Video", label:"Neena Neena", channel:"Anand Audio", nopage:true},
   {id:"2G-WKPylajU", film:"mr-jack", title:"Mr. Jack", type:"Video Song", label:"Arambha Vasantha", channel:"Anand Audio"},
   {id:"9qQjVnQAGys", film:"mr-jack", title:"Mr. Jack", type:"Video Song", label:"Title Track", channel:"Anand Audio"},
   {id:"zN5bKS9SlrI", film:"mr-jack", title:"Mr. Jack", type:"Lyrical Video", label:"Ee Midithake", channel:"Anand Audio"},
@@ -39,7 +41,7 @@ window.videoGroups = list => {
   list.forEach(v => { if (!groups.has(v.film)) groups.set(v.film, []); groups.get(v.film).push(v); });
   return [...groups].map(([film, vids]) => `
     <div class="vmovie">
-      <h3><a href="film.html?f=${film}">${vids[0].title}</a></h3>
+      <h3>${vids[0].nopage ? vids[0].title : `<a href="film.html?f=${film}">${vids[0].title}</a>`}</h3>
       <div class="vrow">${vids.slice().sort((a, b) => rank(a) - rank(b)).map(videoCard).join('')}</div>
     </div>`).join('');
 };
