@@ -4,6 +4,7 @@
 //   type  = one of VIDEO_TYPES below, spelled the same way
 //   image = for a poster picture instead of a video: use image:"assets/announcements/name.jpg" and no id
 window.VIDEOS = [
+  {id:"u3gFLAGL-Ko", film:"nelson", title:"Nelson", type:"Teaser", label:"4K Teaser (Kannada)", channel:"Anand Audio"},
   {id:"Nnyzv1N2AyQ", film:"sainika-2", title:"Sainika 2", type:"Teaser", label:"Official Teaser", channel:"Rajayogi Films"},
   {id:"65vW8_pnhG0", film:"karnatabalam-ajeyam", title:"Karnatabalam – Ajeyam", type:"Teaser", label:"Official Teaser", channel:"Rajayogi Films", nopage:true},
   {id:"FHuUAcyT3Lw", film:"bheema", title:"Bheema", type:"Teaser", label:"First Look Teaser", channel:"Anand Audio", nopage:true},
