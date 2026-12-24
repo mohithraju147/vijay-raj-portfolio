@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Videos — Vijay Raj B G, Film Editor</title>
+<meta name="description" content="Vijay Raj B G, film editor. Editing films, shaping emotions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@1,500;1,700&family=Montserrat:wght@400;500;600&family=Oswald:wght@500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="main.css?v=2">
+<link rel="stylesheet" href="videos.css">
+</head>
+<body class="page">
+<header class="solid" id="top">
+  <div class="wrap nav">
+    <a href="index.html" class="logo"><b>VR</b><div><span>Vijay Raj B G</span><small>FILM EDITOR</small></div></a>
+    <nav>
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#filmography">Filmography</a></li>
+        <li><a href="showreel.html">Showreel</a></li>
+        <li><a href="videos.html" class="on" aria-current="page">Videos</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="contact.html">Let's Collaborate →</a>
+    <button class="burger" aria-label="Menu" id="burger">☰</button>
+  </div>
+</header>
+
+<section class="vids" id="videos">
+  <div class="wrap">
+    <div class="eyebrow">Latest Releases</div>
+    <h2>Trailers &amp; Teasers</h2>
+    <div id="vgroups"></div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <p>Let's create<br>the next story together.</p>
+    <a class="btn" href="contact.html">Get in Touch →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Vijay Raj B G — Film Editor</span>
+    <span id="footLinks"></span>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+<script src="videos.js"></script>
+<script>document.getElementById('vgroups').innerHTML = videoGroups(VIDEOS);</script>
+<script src="main.js"></script>
+</body>
+</html>

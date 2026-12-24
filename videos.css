@@ -1,0 +1,29 @@
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:30px}
+.vgrid .vcard{margin:0;max-width:860px;width:100%}
+.vframe,.vplayer{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line)}
+.vframe{position:relative;cursor:pointer;background:#000 center/cover;box-shadow:0 18px 50px rgba(0,0,0,.6);transition:.35s}
+.vframe[hidden]{display:none}
+.vframe::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.45),transparent 55%)}
+.vframe i{position:absolute;left:50%;top:50%;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;border:1px solid rgba(233,225,214,.85);background:rgba(0,0,0,.4);z-index:1;transition:.35s}
+.vframe i::before{content:"";position:absolute;left:50%;top:50%;margin:-10px 0 0 -5px;border-left:17px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.vframe:hover{border-color:var(--red)}.vframe:hover i{background:var(--red);border-color:var(--red);transform:scale(1.08)}
+.vcard figcaption{padding-top:16px}
+.vcard small{display:inline-block;font-family:var(--sans);font-size:9px;letter-spacing:.28em;text-transform:uppercase;border:1px solid var(--red);background:rgba(122,10,8,.45);padding:6px 11px;margin-bottom:10px}
+.vcard b{display:block;font-weight:500;font-size:28px;letter-spacing:.04em}
+.vcard span{font-family:var(--sans);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.vids{padding:80px 0 90px;border-top:1px solid var(--line);background:var(--bg)}
+.vids .eyebrow{color:var(--red);margin-bottom:12px}
+.vids h2{font-size:30px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;margin-bottom:34px}
+@media(max-width:560px){.vids h2{font-size:22px}.vframe i{width:58px;height:58px;margin:-29px 0 0 -29px}}
+
+/* one block per movie: two videos side by side */
+.vmovie+.vmovie{margin-top:56px}
+.vmovie h3{display:flex;align-items:center;gap:18px;font-weight:500;font-size:28px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:22px}
+.vmovie h3::before{content:"";width:30px;height:2px;background:var(--red)}
+.vmovie h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.vmovie h3 a:hover{color:var(--red)}
+.vrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.vrow .vcard{margin:0}
+.vrow figcaption b{display:none}
+.vrow figcaption small{margin-right:12px;margin-bottom:0}
+@media(max-width:700px){.vrow{grid-template-columns:minmax(0,1fr)}.vmovie h3{font-size:22px}}
