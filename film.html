@@ -80,7 +80,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 .logo small{color:#e0413d;font-weight:600}
 @media(max-width:560px){.blk h2{letter-spacing:.14em;font-size:24px;line-height:1.35}}
 </style>
-<link rel="stylesheet" href="videos.css">
+<link rel="stylesheet" href="videos.css?v=2">
 </head>
 <body>
 <header>
@@ -94,7 +94,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 
 <script src="site.js"></script>
 <script src="films.js"></script>
-<script src="videos.js"></script>
+<script src="videos.js?v=2"></script>
 <script>
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const slug = new URLSearchParams(location.search).get('f');
@@ -137,7 +137,7 @@ if (i < 0) {
     ${f.synopsis ? `<p>${esc(f.synopsis)}</p>` : `<div class="empty">Synopsis coming soon.</div>`}
   </div></section>
 
-  ${VIDEOS.some(v => v.film === f.slug) ? `<section class="blk"><div class="wrap"><h2>Trailers &amp; Teasers</h2><div class="vgrid">${VIDEOS.filter(v => v.film === f.slug).sort((x, y) => ['Trailer','Teaser','Song','Promo'].indexOf(x.type) - ['Trailer','Teaser','Song','Promo'].indexOf(y.type)).map(videoCard).join('')}</div></div></section>` : ''}
+  ${VIDEOS.some(v => v.film === f.slug) ? `<section class="blk"><div class="wrap"><h2>Videos</h2><div class="vgrid">${VIDEOS.filter(v => v.film === f.slug).sort((x, y) => VIDEO_ORDER.indexOf(x.type) - VIDEO_ORDER.indexOf(y.type)).map(videoCard).join('')}</div></div></section>` : ''}
 
   ${stills.length ? `<section class="blk"><div class="wrap"><h2>Stills</h2><div class="stills">${stills.map(s => `<img src="${esc(s)}" alt="Still from ${esc(f.title)}" loading="lazy">`).join('')}</div></div></section>` : ''}
 
